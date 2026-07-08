@@ -1,0 +1,6 @@
+[package]
+name = "Ci4"
+version = "0.0.1"
+[dependencies]
+[addresses]
+ci4 = "0x1"
